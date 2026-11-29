@@ -70,9 +70,8 @@ checks on the item template skip missing/foreign offers.
 
 ## Compatibility
 
-- **SPT 4.1.x**, tested on **4.1.6** (the mod was validated by running a server built from
-  the 4.1.6 sources in both normal and strict modes: 2421 prices, 8 removals, and
-  7 additions applied, no errors or warnings).
+- **SPT 4.1.x**, tested on **4.1.6** (the mod was run in both normal and strict modes;
+there are no errors or warnings).
 - **SVM:** compatible. Mind the load order above: SVM's multipliers will stack on top of
   live prices; for an exact live economy, set them to 1.0 or enable `enforceExactPrices`.
   Other SVM settings are unaffected.
@@ -103,7 +102,7 @@ Rename `config.example.json` to `config.json` next to the DLL:
 - `enforceExactPrices` — strict mode (see above), off by default.
 - `verbosePerTraderLog` — per-trade, line-by-line logging.
 
-The `overrides.json` file next to the DLL is the data itself (2,421 prices, 8 removals,
+The `overrides.json` file next to the DLL is the data itself (2421 prices, 8 removals,
 7 additions). It takes priority over the copy embedded in the DLL: the data can be updated
 without recompiling. If the file is deleted, the mod falls back to the embedded copy.
 
